@@ -1,0 +1,3 @@
+# Welcome to Megacorps wiki!
+
+This is the Megacorp wiki page and is currently under maintenance.... 
